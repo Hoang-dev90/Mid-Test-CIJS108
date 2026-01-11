@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
+    "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #13151a;
+  color: #ffffff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #13151a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4a4a4a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #666;
+}
+
+.ant-input {
+  background-color: #22252e !important;
+  border: none !important;
+  color: #9ca3af !important;
+}
+
+.ant-input::placeholder {
+  color: #6b7280 !important;
+}
+
+.ant-input-affix-wrapper {
+  background-color: #22252e !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 8px 16px !important;
+}
+
+.ant-input-prefix {
+  color: #9ca3af !important;
+  margin-right: 8px !important;
+}

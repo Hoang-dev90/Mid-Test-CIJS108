@@ -1,0 +1,57 @@
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.ant-layout {
+  background: #141414;
+}
+
+.ant-menu-dark {
+  background: transparent !important;
+}
+
+.ant-menu-dark .ant-menu-item-selected {
+  background-color: transparent !important;
+  color: #e50914 !important;
+}
+
+.ant-menu-dark .ant-menu-item:hover {
+  color: #e50914 !important;
+}
+
+.ant-card {
+  transition: transform 0.3s ease;
+}
+
+.ant-card:hover {
+  transform: translateY(-4px);
+}
+
+.ant-input {
+  background-color: #1f1f1f !important;
+  border-color: #404040 !important;
+  color: #ffffff !important;
+}
+
+.ant-input::placeholder {
+  color: #737373 !important;
+}
+
+.ant-input:focus,
+.ant-input:hover {
+  border-color: #e50914 !important;
+}
+
+.ant-tag {
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.ant-rate-star {
+  font-size: 14px !important;
+}
